@@ -1,0 +1,11 @@
+Control ID,Domain,Requirement,Owner Role,Target Milestone,Evidence Artifact Needed,Status
+DPDP-01,Data Inventory,Catalog all digital personal data touchpoints across web app CRM billing and logs,Engineering / Ops,Q1 2027,Personal Data Inventory Register,Not Started
+DPDP-02,Role Classification,Document Data Fiduciary vs Data Processor boundaries per SaaS customer contract,Legal / Product,Q1 2027,Signed DPA & Role Matrix,Not Started
+DPDP-03,Notice & Consent,Publish itemised Privacy Notice describing personal data collected and specified purposes,Legal / Growth,Q1 2027,Versioned Public Privacy Notice,Not Started
+DPDP-04,Consent Logging,Store verifiable consent timestamp notice version and purpose string,Engineering,Q1 2027,Consent Audit Table Export,Not Started
+DPDP-05,Consent Withdrawal,Provide self-serve or ticketed mechanism to withdraw consent cleanly,Product / Support,Q1 2027,Account Settings / Withdrawal SOP,Not Started
+DPDP-06,Grievance Redressal,Publish Grievance Officer name email and response SLA on website and Trust Center,Compliance / Ops,Q1 2027,Trust Center & Privacy Footer,Not Started
+DPDP-07,Principal Rights,Implement workflow for access correction updating and erasure requests,Support / Eng,Q1 2027,DSR / Principal Rights Runbook,Not Started
+DPDP-08,Security Safeguards,Enforce encryption at rest encryption in transit MFA and least-privilege RBAC,Security / Infra,Immediate,Cloud IAM & KMS Config Evidence,Not Started
+DPDP-09,Breach Response,Maintain breach detection escalation and CERT-In / Data Protection Board readiness runbook,Security / Legal,Q1 2027,Incident Response Playbook PDF,Not Started
+DPDP-10,Retention & Erasure,Define retention schedules and automated purge rules when purpose is fulfilled,Engineering / Ops,Q2 2027,Data Retention Policy & Cron Logs,Not Started
