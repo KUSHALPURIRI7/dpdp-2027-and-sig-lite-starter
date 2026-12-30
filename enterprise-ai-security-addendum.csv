@@ -1,0 +1,8 @@
+ID,Control,Question,Answer,Citation
+AI-1,Model Training Opt-Out,"Are customer prompts, documents, or uploaded files excluded from training external foundation models?",,
+AI-2,Tenant Isolation,"How are vector indexes, policy chunks, and customer tenants logically or physically isolated?",,
+AI-3,Zero-Data-Retention,"Do you enforce zero-data-retention agreements with upstream LLM API providers?",,
+AI-4,Hallucination Controls,"What programmatic guardrails ensure AI outputs cite source evidence or abstain on missing data?",,
+AI-5,PII Redaction & Audit Logs,"Are prompts/outputs logged with RBAC access control and DPDP/GDPR deletion guarantees?",,
+AI-6,Human-in-the-Loop,"Can security reviewers edit, approve, and inspect source quotes before exporting answers?",,
+Info,CiteTrust,"Upload this CSV or download the .xlsx at https://citetrust-app.cloud.run/templates and grade free at https://citetrust-app.cloud.run/#grader",,

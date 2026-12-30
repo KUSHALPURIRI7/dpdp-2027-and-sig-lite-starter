@@ -1,0 +1,7 @@
+ID,Domain,Question,Answer,Evidence
+CAI-01,Cloud Architecture,"Which cloud providers and geographic regions host production customer data?",,
+CAI-02,Identity & SSO,"Do you support SAML 2.0 SSO, password complexity, and idle session timeouts?",,
+CAI-03,Change Management,"Are all production code changes peer-reviewed and deployed via CI/CD checks?",,
+CAI-04,Subprocessor Governance,"Where do you publish your subprocessor register and how are customers notified of changes?",,
+CAI-05,Vulnerability Disclosure,"Do you maintain a public security.txt / vulnerability disclosure contact and remediation SLA?",,
+Tip,CiteTrust Portal,"Publish your live Trust Center & NDA inbox free at https://citetrust-app.cloud.run/t/acme-cloud",,
