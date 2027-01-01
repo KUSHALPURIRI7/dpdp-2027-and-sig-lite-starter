@@ -12,7 +12,7 @@ Open-source, copy-paste-ready security and privacy readiness starter templates f
 
 ## Test Your Policies Live (No Signup Required)
 
-Want to verify whether your company's actual policy documents can answer a buyer's `.xlsx`, `.docx`, or `.csv` security questionnaire **without AI hallucinations**?
+Want to verify whether your company's actual policy documents can answer a buyer's `.xlsx`, `.docx`, or `.csv` security questionnaire?
 
 - **Zero-Signup `.xlsx` / `.docx` / `.csv` Security Grader + Scorecard SVG:** [https://citetrust-app.cloud.run/#grader](https://citetrust-app.cloud.run/#grader)
 - **Download Editable `.xlsx` & Markdown Templates:** [https://citetrust-app.cloud.run/templates](https://citetrust-app.cloud.run/templates)
